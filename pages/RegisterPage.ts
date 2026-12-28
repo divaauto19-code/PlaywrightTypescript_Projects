@@ -100,6 +100,7 @@ export class RegisterPage {
   */
   async isSuccessMessageDisplayed(): Promise<boolean> {
   try {
+  await this.txtSuccessMessage.waitFor({ state: 'visible' });
   return await this.txtSuccessMessage.isVisible();
   } catch (error) {
   console.log(`Error checking success message: ${error}`);
@@ -167,6 +168,7 @@ export class RegisterPage {
   */
   async isRegisterPageDisplayed(): Promise<boolean> {
   try {
+  await this.headingRegisterAccount.waitFor({ state: 'visible' });
   return await this.headingRegisterAccount.isVisible();
   } catch (error) {
   console.log(`Error checking register page: ${error}`);

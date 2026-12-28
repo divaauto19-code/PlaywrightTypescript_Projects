@@ -11,7 +11,7 @@ type LoginData = {
 
 const loginData = dataProvider.readCsv(
   path.resolve(process.cwd(), 'testdata/opencart_logindata.csv'), 
-) as LoginData[]
+) as LoginData[] 
 
 for (const [index, data] of loginData.entries()) {
   test(`${data.testName} (CSV row ${index + 1}) @master @sanity @regression @web @datadriven`, async ({

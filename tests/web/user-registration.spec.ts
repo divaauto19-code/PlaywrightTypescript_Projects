@@ -36,8 +36,7 @@ test('User Registration Flow @master @sanity @regression @web', async ({ homePag
   })
 
   await test.step('3) Verify that the registration page is displayed', async () => {
-  const isRegisterPageDisplayed = await registerPage.isRegisterPageDisplayed()
-  expect(isRegisterPageDisplayed).toBeTruthy()
+  expect(await registerPage.isRegisterPageDisplayed()).toBeTruthy()
   })
 
   await test.step('4) Generate a unique customer email', async () => {
