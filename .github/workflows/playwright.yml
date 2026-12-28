@@ -68,7 +68,7 @@ jobs:
       - name: 🧪 Run Playwright Tests
         shell: pwsh
         run: |
-          $suite = "${{ inputs.test_suite || 'test:e2e' }}"
+          $suite = "${{ inputs.test_suite || 'test:web' }}"
           $browser = "${{ inputs.browser || 'chromium' }}"
           $mode = "${{ inputs.mode || 'headless' }}"
 
